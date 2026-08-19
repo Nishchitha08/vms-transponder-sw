@@ -43,7 +43,7 @@ void TransponderBIT_Cyclic(void)
     if (!Transponder_IsCommLinkActive())
     {
         cbitStatus = BIT_STATUS_FAIL;
-        HM_RaiseError(HM_ERR_XPDR_COMM_LOSS, HM_SEVERITY_MAJOR);
+        /* HM error removed - redundant with timeout/ack failure HM error */
         return;
     }
 
