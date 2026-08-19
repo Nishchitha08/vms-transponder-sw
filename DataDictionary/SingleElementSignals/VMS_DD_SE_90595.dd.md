@@ -10,7 +10,7 @@
 | Range | -500.0 to 15000.0 |
 | Resolution | 0.1 |
 | Default Value | 0.0 |
-| Set By | Nse_SolSel |
+| Set By | |
 | Used By | TransponderIcd |
-| Requirement | SWRD-VMSAppSW-19514 |
+| Requirement | |
 | Description | Altitude for ADS-B transmission |

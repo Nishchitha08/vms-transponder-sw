@@ -25,7 +25,7 @@ void TransponderAck_Init(void)
 /**
  * @brief Process acknowledge state machine
  */
-void TransponderAck_Process(void)
+void  TransponderAck_Process(void)
 {
     if (!waitingForAck)
     {

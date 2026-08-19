@@ -10,7 +10,7 @@
 | Range | 0.0 to 6.2832 |
 | Resolution | 0.0001 |
 | Default Value | 0.0 |
-| Set By | Nse_SolSel |
+| Set By | |
 | Used By | TransponderIcd |
-| Requirement | SWRD-VMSAppSW-19514 |
+| Requirement | |
 | Description | Ground track angle for ADS-B transmission |

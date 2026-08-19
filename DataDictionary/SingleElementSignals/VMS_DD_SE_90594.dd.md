@@ -10,7 +10,7 @@
 | Range | 0.0 to 300.0 |
 | Resolution | 0.01 |
 | Default Value | 0.0 |
-| Set By | Nse_SolSel |
+| Set By | |
 | Used By | TransponderIcd |
-| Requirement | SWRD-VMSAppSW-19514 |
+| Requirement | |
 | Description | Airspeed for ADS-B transmission |
